@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>United Shotokan Karate Association</title>
+
+        <!-- Favicon -->
+   
+        <link rel="shortcut icon" type="text/css" href=" https://uska.in/assets/img/core-img/Logo.png">
+        <!-- ===================== All CSS Files ===================== -->
+
+        <link rel="stylesheet" type="text/css" href="/assets/css/css/bootstrap.min.css">
+        <link rel="stylesheet" type="text/css" href="/assets/css/css/style.css">
+
+        <link rel="stylesheet" type="text/css" href="/assets/css/css/owl.carousel.min.css">
+		
+		<link rel="stylesheet" type="text/css" href="/assets/css/css/responsive2.css">
+
+           <link rel="stylesheet" type="text/css" href="/assets/css/css/responsive.css">
+
+          
+             
+             <link rel="stylesheet" type="text/css" href="/assets/css/css/fontawesome.css">
+             
+              <link rel="stylesheet" type="text/css" href="/assets/css/css/fontawesome.min.css">
+ 			    
+                 <link rel="stylesheet" type="text/css" href="/assets/css/css/font-awesome.min.css">
+
+ 				<link rel="stylesheet" type="text/css" href="/assets/css/css/all.css">
+ 				
+ 				<link rel="stylesheet" type="text/css" href="/assets/css/css/animate.css">
+
+
+
+
+                <style>
+
+                    /*gallary*/
+                     .imgfix img{
+            
+                                height:160px !important ;
+                                width: fit-content !important; 
+                                        
+                                }
+                      @media only screen and (max-width: 972px)
+                               {
+                                .imgfix img{
+                                    height:271px !important ;
+                                  }
+
+                                 .gallery_area{
+                                    padding-top: 29px !important ;
+                                    font-size: 20px;
+                                 } 
+
+                                .size h1{
+                                    font-size: large !important;
+                                    font-weight: 100px !important;
+                                } 
+                               }
+                       @media only screen and (max-width: 750px)
+                               {
+                                .imgfix img{
+                                    height:310px !important ;
+                                  }
+                                    .size h1{
+                                    font-size: 31px !important;
+                                    font-weight: 100px !important;
+                                } 
+                               }
+
+                     @media only screen and (max-width: 979px){
+                        .slogo{
+                            display: contents !important;
+                            font-family: 'Rye';
+                               font-weight: normal;
+                               font-style: normal;
+                              
+                        }
+                         .slogo  b{
+                           position: relative;
+                           right: 10px;
+                              
+                        }
+                     }
+
+
+
+
+                               /*aboutus*/
+                     /*   section {
+                                    padding: 60px 0;
+                                }*/
+
+                section .section-title {
+                        text-align: center;
+                        color: #080808;
+                        margin-bottom: 50px;
+                        font-family: 'Rye';
+                       font-weight: normal;
+                       font-style: normal;
+                       }
+                        #tabs{
+                            background: #fff;
+                            color: #080808;
+                        }
+                        #tabs h6.section-title{
+                               font-family: 'Rye'!important;
+                               font-weight: normal !important;
+                               font-style: normal !important;
+                              
+                        }
+
+                        #tabs .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link.active {
+                            color: #f3f3f3;
+                            background-color: transparent;
+                            border-color: transparent transparent #f3f3f3;
+                            border-bottom: 4px solid !important;
+                   /*          border-right: .6px solid !important;
+                             border-left: .6px solid !important;*/
+                            font-size: 20px;
+                            font-weight: bold;
+                        }
+                        #tabs .nav-tabs .nav-link {
+                            border: 1px solid transparent;
+                            border-top-left-radius: .25rem;
+                            border-top-right-radius: .25rem;
+                            color: #100568;
+                            font-size: 20px;
+                        }
+
+                @media (max-width: 480px){
+                    .section-title {
+                        padding-top:43px !important;
+                        font-size: 29px !important;
+                    }
+                    .slogo {
+                         padding-top: 100px !important;
+                        font-size: 21px !important;
+              
+                    }
+                }       
+                     @media (max-width: 982px){
+                        .main_menu_area .navbar.navbar-expand-lg .navbar-nav li.submenu .dropdown-menu{
+                            visibility: visible !important;
+                        }
+
+                     }
+
+                     @media  (max-width: 767px){
+                                .single_slide {
+                                    height: 446px;
+                                    margin-top: 42px;
+                                }
+                                .welcome_area .owl-dot {
+                                    margin-top: 50px;
+                                }
+                                .section_padding_100{
+                                    padding-bottom: 37px;
+                                    padding-top: 0px;
+                                }
+                            }
+
+
+                     @media (max-width: 483px){
+                                .single_slide {
+                                    height: 263px;
+                                    margin-top: 42px;
+                                }
+                            }
+                </style>
+
+                
+
+    </head>
+
+     <body style="overflow-x: hidden;" >
+        
+
+
+    <!-- start header -->
+
+    <header class="main_header_area" id="home" style=" box-shadow: 0px 0px 14px -2px #9b9b9b;">
+                <div class="top_header_area row m0" >
+                    <div class="container">
+                        <div class="float-left">
+                            <a href="tel:8425888114"><i class="fas fa-phone-alt" ></i>8425888114</a>
+                         </div>
+                        <div class="float-right">
+                             <a href="mailto:united@uska.in"><i class="far fa-envelope"></i> united@uska.in&nbsp;</a><!-- <a href="mailto:officialuska.in@gmail.com<"><i class="far fa-envelope"></i>  officialuska.in@gmail.com</a> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="main_menu_area">
+                    <div class="container">
+                         <nav class="navbar navbar-expand-lg navbar-light bg-light text-center"> 
+                            <a class="navbar-brand brand" 
+                                href="/Home">
+                          <img src="/assets/img/Logo.png"  style="width: 100px; border-radius: 50%;box-shadow: inset 0px 0px 21px 0px rgba(255,255,255,1);margin-top:  0px; " > 
+                                <img src="/assets/img/Logo.png" style="height: 50px;position: relative;bottom: 29px; margin-right: 15px;margin-top: -17px; " alt=""/> 
+                            </a>
+                       
+                            <h6 class="slogo section-title" style="font-size: 26px !important;
+                              background: -webkit-linear-gradient(#604ed2,#0f0b2f) ;
+                              text-shadow: 4px 4px 4px rgba(16,5,104,0.2) ;
+                              -webkit-text-fill-color: #100568;display: none;
+                               "><b>United Shotokan<br>Karate Association</b>  </h6>
+                                
+                                <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                         data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> 
+                                        <span class="my_toggle_menu"> 
+                                                <span></span>
+                                                <span></span>
+                                                <span></span> 
+                                        </span> 
+                                </button>
+                                <div class="collapse navbar-collapse" style="text-align: left;"  id="navbarSupportedContent">
+                                    <ul class="navbar-nav mr-auto">
+                                    <!--<ul class="navbar-nav mr-auto">-->
+                                        <li  class="active"> <a href="/Home">Home</a></li>
+                                        <li class=" submenu"><a href="#">About</a>
+                                            <ul  class="dropdown-menu">
+                                                <li><a href="/About/us"> About Us</a></li>
+                                                 <li><a href="/About/members"> Members</a></li>
+                                            </ul>
+                                        </li>
+                                        <li> <a href="/Games">Games</a></li>
+                                        
+                                    </ul>
+                                    <ul class="navbar-nav justify-content-end">
+                                         <li> <a href="/Gallary">Gallery</a></li>
+                                        <li class=" submenu"><a href="/Branches">Branches</a>
+                                        </li>
+                                        <li > <a href="/Contact"> Contact Us</a> </li>
+                                    </ul>
+                                </div>
+                        </nav>
+                    </div>
+                </div>
+            </header>
+
+<section class="welcome_area clearfix" style="margin-top: 93px; ">
+    <div class="welcome_slides">
+        <!-- Single Slide -->
+        <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/edu-1.jpg);">
+            <div class="slide_text">
+                <div class="table">
+                    <div class="table_cell">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+                                    <!--       <h2 data-animation="fadeInUp" data-delay="200ms" data-duration="500ms">Sample title</h2>
+
+                                                                <p data-animation="fadeInUp" data-delay="500ms" data-duration="500ms">Sample description.</p> -->
+                                    <!-- <a href="#" class="btn welcome-btn" data-animation="fadeInUp" data-delay="800ms" data-duration="500ms">Click ME <i class="fa fa-angle-right"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Single Slide -->
+        <!-- <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/image2.jpg);">
+
+                                        <div class="slide_text">
+
+                                            <div class="table">
+
+                                                <div class="table_cell">
+
+                                                    <div class="container">
+
+                                                       <div class="row">
+
+                                                            <div class="col-12">
+
+                                                            </div>  
+
+                                                        </div>
+
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div> -->
+        <!-- Single Slide -->
+        <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/image1.jpg);">
+            <div class="slide_text">
+                <div class="table">
+                    <div class="table_cell">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+                                    <!--         <h2 data-animation="fadeInUp" data-delay="200ms" data-duration="500ms">Sample title</h2>
+
+                                                                <p data-animation="fadeInUp" data-delay="500ms" data-duration="500ms">Sample description.</p> -->
+                                    <!-- <a href="#" class="btn welcome-btn" data-animation="fadeInUp" data-delay="800ms" data-duration="500ms">Click ME <i class="fa fa-angle-right"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/slider3.jpg);">
+            <div class="slide_text">
+                <div class="table">
+                    <div class="table_cell">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+                                    <!--         <h2 data-animation="fadeInUp" data-delay="200ms" data-duration="500ms">Sample title</h2>
+
+                                                                <p data-animation="fadeInUp" data-delay="500ms" data-duration="500ms">Sample description.</p> -->
+                                    <!-- <a href="#" class="btn welcome-btn" data-animation="fadeInUp" data-delay="800ms" data-duration="500ms">Click ME <i class="fa fa-angle-right"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/slide4.jpg);">
+            <div class="slide_text">
+                <div class="table">
+                    <div class="table_cell">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+                                    <!--         <h2 data-animation="fadeInUp" data-delay="200ms" data-duration="500ms">Sample title</h2>
+
+                                                                <p data-animation="fadeInUp" data-delay="500ms" data-duration="500ms">Sample description.</p> -->
+                                    <!-- <a href="#" class="btn welcome-btn" data-animation="fadeInUp" data-delay="800ms" data-duration="500ms">Click ME <i class="fa fa-angle-right"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="single_slide text-center" style="background-image: url(assets/img/bg-pattern/slide5.jpg);">
+            <div class="slide_text">
+                <div class="table">
+                    <div class="table_cell">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12">
+                                    <!--         <h2 data-animation="fadeInUp" data-delay="200ms" data-duration="500ms">Sample title</h2>
+
+                                                                <p data-animation="fadeInUp" data-delay="500ms" data-duration="500ms">Sample description.</p> -->
+                                    <!-- <a href="#" class="btn welcome-btn" data-animation="fadeInUp" data-delay="800ms" data-duration="500ms">Click ME <i class="fa fa-angle-right"></i></a> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ===================== Welcome Area End ===================== -->
+<!-- ===================== Search Courses Area Start ===================== -->
+<div class="search_courses_area section_padding_100">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <!-- Search Text -->
+                <div class="search_text">
+                    <h2>About Us</h2>
+                    <p>Welcome to our club USKA,is the organisation which was established in Feb 2005,our organisation was started with the intension to promote karate training of Shotokan style.With karate we do teach other martial styles as we are affiliated to different styles which are recognized and registered by State Government of India.</p>
+                </div>
+                <!-- Search Form -->
+                <!--  <div class="search_form">
+
+                                                <form action="#" method="get">
+
+                                                    <div class="form-row">
+
+                                                        <div class="form-group col-12 col-md-7">
+
+                                                            <input type="text" class="form-control keyword" placeholder="Type your keywords">
+
+                                                        </div>
+
+                                                        <div class="form-group col-12 col-md-3">
+
+                                                            <select class="custom-select options w-100">
+
+                                                                <option selected>Choose...</option>
+
+                                                                <option value="1">One</option>
+
+                                                                <option value="2">Two</option>
+
+                                                                <option value="3">Three</option>
+
+                                                            </select>
+
+                                                        </div>
+
+                                                        <div class="form-group col-12 col-md-2">
+
+                                                            <button type="submit" class="btn submit-btn btn-primary w-100">Search</button>
+
+                                                        </div>
+
+                                                    </div>
+
+                                                </form>
+
+                                            </div> -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ===================== Search Courses Area End ===================== -->
+<!-- ===================== Awesome Feature Area Start ===================== -->
+<section class="awesome_features_area clearfix">
+    <!-- Single Feature Area Start -->
+    <div class="single_feature">
+        <div class="feature_img">
+            <i class="fa fa-calendar-alt"></i>
+        </div>
+        <div class="feature_text">
+            <h5>15 Years Of Experiance</h5>
+        </div>
+    </div>
+    <!-- Single Feature Area Start -->
+    <div class="single_feature">
+        <div class="feature_img">
+            <!--  <i class="fa fa-graduation-cap"></i> -->
+            <i class="fas fa-ribbon"></i>
+        </div>
+        <div class="feature_text">
+            <h5>6 Affiliations </h5>
+        </div>
+    </div>
+    <!-- Single Feature Area Start -->
+    <div class="single_feature">
+        <div class="feature_img">
+            <i class="fa fa-user-plus"></i>
+        </div>
+        <div class="feature_text">
+            <h5>Experiance Teachers</h5>
+        </div>
+    </div>
+    <!-- Single Feature Area Start -->
+    <div class="single_feature">
+        <div class="feature_img">
+            <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <div class="feature_text">
+            <h5>16 Branches</h5>
+        </div>
+    </div>
+</section>
+<!-- ===================== Awesome Feature Area End ===================== -->
+<section class="container-fluid" style="background-color: #fff; ">
+    <div class="row">
+        <div class="col-md-6 col-sm-12" style="background-image: url(assets/img/gallery/sir.JPG);height:500px;width: 100%; background-position: center;
+
+                                            background-size: cover;background-repeat: no-repeat;">
+        </div>
+        <div class="col-md-6 col-sm-12" style="background-color: #eaeaeaa6;">
+            <center style="font-family: 'Roboto', sans-serif;">
+                <p style="padding-top: 20px;">
+                    <h2><i class="fas fa-ribbon" style="color: #100568;"> </i>
+                        <b style="color: #100568;">Renshi.</b> <b> Mandar Panvelkar </b> </h2>
+                </p>
+                <p>Founder and President of United Shotokan Karate Association, INDIA</p>
+            </center>
+        </div>
+    </div>
+</section>
+</div>
+</div>
+</div>
+</div>
+<!-- ===================== About Us Area End ===================== -->
+<!-- ================== Gallery Area Start ================== -->
+<section class="gallery_area column clearfix" style="padding-top: 80px;background-color: #fff;">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <!-- Section Heading Start -->
+                <div class="search_text">
+                    <h2>Affiliated with and Recognised by</h2>
+                    <br><br>
+                </div>
+                <!-- Section Heading End -->
+            </div>
+        </div>
+    </div>
+    <div class="gallery_full_width_images_area">
+        <div class="container-fluid ">
+            <div class="card" style="padding: 20px; border:none;">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/wkf.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>World Karate Federation (WKF)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- KarateAssociationOfIndia.png -->
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/KIO-logo.jpeg);background-size: cover;background-position:center; height:350px; width: 350px;border-radius:12px;  display: block;box-shadow:0px 0px 30px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <!-- <p>Karate Association Of India</p> -->
+                                        <p>Karate India Organization</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/NepalShatokonKarate2.png);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>Nepal Shotokan Karate Association</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/waskf.png);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>World Amature Shotokan Karate Federation</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/Olympic.png);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>International Olympic committee(IOC)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/akf.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>Asian Karate Federation(AKF)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/CommomWealthKarateFada.png);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>Commonwealth Karate Federation(CKF)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/SouthAsianKarateFadaretion.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>South Asian Karate Federation(SAKF)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/AssociationOfIndianUnivercities.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>Association of indian university(AIU)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/SchoolGamesFadarationOfIndia.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>School Games Federation Of India (SGFI)</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-xs-12 wow bounceOut single_gallery_item four-column" style="padding: 20px;display: flex;justify-content: center;align-items: center;flex-flow: column;">
+                        <div style="background-image: url(assets/img/gallery/logo/fossilex.jpg);background-size: cover;background-position: center; height:350px; width: 350px;  display: block;border-radius:12px; box-shadow: 0px 0px 20px 0px grey;"></div>
+                        <div class="hover_overlay">
+                            <div class="table">
+                                <div class="table_cell">
+                                    <div class="gallery_info">
+                                        <h5>Affiliated by:</h5>
+                                        <p>Fossilex chemtech pvt ltd</p>
+                                    </div>
+                                    <!-- Popup links -->
+                                    <!--  <div class="links">
+
+                                                                    <a class="magnific-popup" href="/assets/img/gallery/logonska.gif"><i class="fa fa-search" aria-hidden="true"></i></a>
+
+                                                                </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--     <div class="container-fluid " style="background-color: #08f; padding: 30px;" >
+
+                                <div class="row ">
+
+                                    <div class="col-12" style="background-color: #fff; padding-top: 100px; padding-bottom: 100px;">
+
+                                      <center>
+
+                                          <h3 style="color:  #080808; font-weight: 700px; ">
+
+                                          No Upcoming Events!!</h3>
+
+                                      </center>  
+
+                                    </div>
+
+                                </div>
+
+                            </div> -->
+<!-- ===================== Popular Courses Area End ===================== -->
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true" style="padding: 5px; position: absolute;  z-index: 185458 !important;">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 style="color: #080808;"><b>  <!-- Upcoming Events --> Recent Events</b> </h3>
+                <h2 class="modal-title text-center" id="exampleModalLabel"></h2>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true" style="font-size: 35px;">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <!-- <section class="welcome_area clearfix" style="margin-top: 93px; " id="home">
+                    <div class="welcome_slides">
+                        <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" style="width: 100%" src="/assets/img/Upcoming_newz/IMG-20240914-WA0026.jpg " class="img-fluid">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" style="width: 100%" src="/assets/img/Upcoming_newz/IMG-20240731-WA0010.jpg " class="img-fluid">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" src="/assets/img/Upcoming_newz/IMG-20240731-WA0011.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" style="width: 100%" src="/assets/img/Upcoming_newz/IMG-20240810-WA0007.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         </div>
+                         <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" style="width: 100%" src="/assets/img/Upcoming_newz/IMG-20240810-WA0006.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class=" <div class="single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" src="/assets/img/Upcoming_newz/USKA_3.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>single_slide text-center">
+                            <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" src="/assets/img/Upcoming_newz/USKA_4.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                              <div class="slide_text">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <img class="img-responsive center-block" src="/assets/img/Upcoming_newz/USKA_5.jpg " class="img-fluid">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section> -->
+                <center>
+                    <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/IMG-20260427-WA0002.jpg " class="img-fluid"> 
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/1001664912.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/1001664914.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/1001664912.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/IMG-20260224-WA0000.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/QYkpGNcWkezD53oRNrL4z7AQ0dAWeJsTwQ.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/IMG-20260302-WA0001.jpg " class="img-fluid">
+                <img style="max-width: 100%; heaight: auto !important;" class="img-responsive center-block" src="/assets/img/Upcoming_newz/IMG-20250703-WA0004.jpg " class="img-fluid">
+                <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src="/assets/img/1000710893.jpg " class="img-fluid">
+                <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src="/assets/img/1000710887.jpg " class="img-fluid">
+                
+                
+                 
+                
+                
+                <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src="https://static.webweb.co/html_updates/uska.in/gallery/gallery-IMG-20230525-WA0005.jpg" class="img-fluid"> -->
+                <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid">
+                <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid">
+                    <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid">
+                    <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- 17Oct2021 -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                    <!-- <img style="max-width: 100%; height: auto !important;" class="img-responsive center-block" src=" " class="img-fluid"> -->
+                </center>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- modal ends --> <footer class="footer_area">
+            <div class="container ">
+                <div class="section_padding_100_70">
+                    <div class="row">
+                        <!-- Footer About Area Start -->
+                        <div class="col-12 col-md-6 col-lg">
+                            <div class="footer_about_us footer-single-part">
+                                <div class="title">
+                                    <h4 style="color: #fff;">About USKA</h4><div class="underline"></div>
+                                    <p style="color: #f7f7f7;">Organisation which are recognized and       registered by State Government of India.</p>
+                                    <!-- Useful Links Title -->
+                                    
+                                </div>
+                        
+                                <div class="footer_social_links">
+                                    <a href="#" style="color: #f7f7f7;"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                                    <a href="#" style="color: #f7f7f7;"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                                    <a href="#" style="color: #f7f7f7;"><i class="fab fa-skype" aria-hidden="true"></i></a>
+                                    <a href="#" style="color: #f7f7f7;"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                                    <a href="#" style="color: #f7f7f7;"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Footer About Area End -->
+
+                        <!-- Contact info Area Start -->
+                        <div class="col-12 col-md-6 col-lg">
+                            <div class="footer_contact_info footer-single-part">
+                                <div class="title">
+                                    <h4  style="color: #fff;">get in touch</h4>
+                                    <!-- Useful Links Title -->
+                                    <div class="underline"></div>
+                                </div>
+                                <!-- single contact info start -->
+                                <div class="footer_single_contact_info">
+                                    <i class="fa fa-thumb-tack" aria-hidden="true" style="color: #f7f7f7;"></i>
+                                    <p  style="color: #f7f7f7;">A-101/1, Near Ayyappa Temple Sector 13, New Panvel - 410206</p>
+                                </div>
+                                <!-- single contact info start -->
+                                <div class="footer_single_contact_info">
+                                    <i class="fas fa-phone-alt" style="color: #f7f7f7;"></i>
+                                    <a href="tel:+8425888114"  style="color: #f7f7f7;">8425888114</a>
+                                   
+                                </div>
+                                <!-- single contact info start -->
+                                <div class="footer_single_contact_info">
+                                   <i class="far fa-envelope"  style="color: #f7f7f7;"></i>
+                                     
+                                    <a href="mailto:united@uska.in"  style="color: #f7f7f7;">united@uska.in</a>
+
+                                </div>
+                               <!--   <div class="footer_single_contact_info">
+                             <i class="far fa-envelope" style="color: #f7f7f7;"></i>
+                                     <a href="mailto:officialuska.in@gmail.com"  style="color: #f7f7f7;">officialuska.in@gmail.com</a>
+                                 </div>
+ -->
+                            </div>
+                        </div>
+                        <!-- Contact info Area End -->
+
+                        <!-- Useful Links Area Start -->
+                        <div class="col-12 col-md-6 col-lg">
+                            <div class="important_links footer-single-part">
+                                <div class="title">
+                                    <h4  style="color: #fff;">Locations</h4>
+                                    <div class="underline"></div>
+                                </div>
+                                <!-- Links Start -->
+                                <div class="links">
+                                    <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> New Panvel</a>
+                                    <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Old Panvel (Ballaleshwar Mandir)</a>
+                                
+                                    <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Khanda colony</a>
+                                    <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Khanda colony(Sector 9
+                                    )</a>
+                                     <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Kamothe </a>
+                                      <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Pen</a>
+                                       <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i>Sukapur </a>
+                                        <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Akurli</a>
+                                         <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Pojanje</a>
+                                         
+                                          <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i>Wakade </a>
+                                          <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Vihighar</a>
+                                          <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i> Panjim (Goa)</a>
+                                          <a href="/Branches" style="color: #f7f7f7;"><i class="fa fa-angle-right" aria-hidden="true"></i>Chandigarh </a>
+                                       
+                         
+
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Useful Links Area Start -->
+                     <!--    <div class="col-12 col-md-6 col-lg">
+                            <div class="important_links footer-single-part">
+                                <div class="title">
+                                    <h4 style="color: #f7f7f7;">Subscribe Newsletter</h4>
+                                    <div class="underline"></div>
+                                </div>
+                                <div class="newsletter_from">
+                                    <form action="#">
+                                        <div class="form-group">
+                                            <input type="email" class="form-control" id="email" placeholder="Enter Your E-mail" required>
+                                        </div>
+                                        <button type="submit" class="btn blog-btn w-100" >Submit <i class="fa fa-paper-plane"></i></button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div> -->
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer Area Start -->
+            <div class="footer_bottom_area">
+                <div class="container">
+                    <div class="row">
+                        <div class="col">
+                            <div class="footer_bottom" style="display: flex; align-items: center;justify-content: center; flex-flow: row;">
+                                <p style="color: #f7f7f7;">Designed & Developed By</p> &nbsp;&nbsp;   <p style="color: #f2f2f2;"> <a href="skyq.in" > SkyQ Infotech</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- ===================== Footer Area End ===================== -->
+
+ 
+        <!-- jQuery (necessary for all JavaScript plugins) -->
+
+        <script type="text/javascript" src="/assets/js/jquery-2.2.4.min.js" ></script>
+        <script type="text/javascript" src="/assets/js/plugins.js " ></script>
+		
+        <script type="text/javascript" src="/assets/js/bootstrap.min.js " ></script>
+        <script type="text/javascript" src="/assets/js/popper.min.js" ></script>
+
+        
+        
+        
+        <script type="text/javascript" src="/assets/js/classy-nav.js" ></script>
+        <script type="text/javascript" src="/assets/js/theme.js " ></script> 
+        <script type="text/javascript" src="/assets/js/active.js " ></script>
+
+
+      <script type="text/javascript">
+            
+
+            $(document).ready(function(){
+
+                $('#exampleModal').modal('show');
+
+                setTimeout(function(){
+                    $('#exampleModal').modal('hide');
+                },25000);
+
+
+                // alert('dee');
+                $('#fsubmit').on('click',function(e){
+                    if ($('#contact2').valid()==true) {
+                        // console.log($("#contact2").serialize());
+                        if($("#name").val() !== "")
+                        {
+                            if($("#mobnumber").val() !== "")
+                            {
+                                $.ajax({
+                                  url : 'http://gajananmaharajnere.org/CI/Welcome/send/',
+                                  type : 'post',
+                                  dataType:'json',
+                                  data : $("#contact2").serialize(),
+                                  success(data)
+                                  {
+                                    if(data === true)
+                                    {
+                                        alert('Email send successfully');
+                                        location.reload();
+                                    }
+                                    else{
+                                        alert('Something went wrong');
+                                    }
+                                    
+                                  }
+                                });
+                            }
+                            else {
+                                alert("Please Enter Contact Number!");
+                            }
+                        }
+                        else {
+                            alert("Please Enter Your Name!");
+                        }
+                    }
+                });
+            });
+    </script>
+    <script type="text/javascript">
+       (function(w,e,b,s,i,t,u){w['webwebObject']=i;w[i]=w[i]||function(){
+       (w[i].d=w[i].d||[]).push(arguments)},w[i].t=1*new Date();t=e.createElement(b),
+       u=e.getElementsByTagName(b)[0];t.async=1;t.src=s;u.parentNode.insertBefore(t,u)
+       })
+       (window,document,'script','//api.webweb.co/webweb.js','webweb');
+       webweb('SiteID', '668D16ED4-27AE8424C-346B8CB42-FE3CA5E5E-3CEC8AA59');
+   </script>
+
+    </html>
+
+
+
+
+
